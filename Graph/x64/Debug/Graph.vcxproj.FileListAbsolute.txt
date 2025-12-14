@@ -1,0 +1,5 @@
+D:\(1) Численные методы\KSR(9.5)\Graphics-ZedGraph-master\x64\Debug\ZedGraph.dll
+D:\(1) Численные методы\KSR(9.5)\Graphics-ZedGraph-master\Graph\x64\Debug\Graph.vcxproj.AssemblyReference.cache
+D:\(1) Численные методы\KSR(9.5)\Graphics-ZedGraph-master\Graph\x64\Debug\Graph.MyForm.resources
+D:\(1) Численные методы\KSR(9.5)\Graphics-ZedGraph-master\Graph\x64\Debug\Graph.vcxproj.GenerateResource.cache
+D:\(1) Численные методы\KSR(9.5)\Graphics-ZedGraph-master\Graph\x64\Debug\Graph.vcxproj.Up2Date
