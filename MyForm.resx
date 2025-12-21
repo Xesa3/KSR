@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="label_description.Text" xml:space="preserve">
-    <value>Здание 9   Вариант-5
+    <value>Задание 9   Вариант-5
 Установления тока в цепи с самоиндукцией
 
 Уравнение : L * dI/dt + R * I = V
@@ -146,10 +146,9 @@ i - Номер шага
 t - Время в текущем шаге интегрирования.                                                           
 I(t_i) Значение тока, полученное методом Рунге–Кутты 4-го порядка на шаге i 
 I_2(t_i) - Значение тока, полученное с помощью двух полушагов ( h/2 ) 
-               (для оценки локальной погрешности).
 I'(t) - Значение тока, вычисленное по аналитической формуле
 Глоб пог - Разность между истинным и численным решением  I'(t_i)  - I(t_i)
-ОЛП - Оценка локальной погрешности по формуле | I_2(t_i) - I(t_i) | / (2^p - 1) ), где ( p = 4 ) — порядок метода.
+ОЛП - Оценка локальной погрешности 
 h - Шаг интегрирования          </value>
   </data>
   <metadata name="backgroundWorker1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">

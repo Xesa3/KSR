@@ -71,6 +71,10 @@ namespace Graph {
 	private: System::Windows::Forms::Label^ label_max_h;
 
 	private: System::Windows::Forms::Label^ label3;
+	private: System::Windows::Forms::TextBox^ textBox_epsilon_zp;
+	private: System::Windows::Forms::Label^ label10;
+
+
 	protected:
 	private: System::ComponentModel::IContainer^  components;
 
@@ -113,6 +117,8 @@ namespace Graph {
 			this->label2 = (gcnew System::Windows::Forms::Label());
 			this->tabControl1 = (gcnew System::Windows::Forms::TabControl());
 			this->tabPage1 = (gcnew System::Windows::Forms::TabPage());
+			this->label10 = (gcnew System::Windows::Forms::Label());
+			this->textBox_epsilon_zp = (gcnew System::Windows::Forms::TextBox());
 			this->textBox_max_h = (gcnew System::Windows::Forms::TextBox());
 			this->label_max_h = (gcnew System::Windows::Forms::Label());
 			this->tabPage2 = (gcnew System::Windows::Forms::TabPage());
@@ -142,7 +148,7 @@ namespace Graph {
 			// 
 			// button1
 			// 
-			this->button1->Location = System::Drawing::Point(142, 471);
+			this->button1->Location = System::Drawing::Point(33, 503);
 			this->button1->Name = L"button1";
 			this->button1->Size = System::Drawing::Size(142, 29);
 			this->button1->TabIndex = 1;
@@ -164,7 +170,7 @@ namespace Graph {
 			this->label1->AutoSize = true;
 			this->label1->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label1->Location = System::Drawing::Point(37, 401);
+			this->label1->Location = System::Drawing::Point(22, 362);
 			this->label1->Name = L"label1";
 			this->label1->Size = System::Drawing::Size(24, 16);
 			this->label1->TabIndex = 3;
@@ -172,7 +178,7 @@ namespace Graph {
 			// 
 			// textBox_I0
 			// 
-			this->textBox_I0->Location = System::Drawing::Point(67, 397);
+			this->textBox_I0->Location = System::Drawing::Point(52, 358);
 			this->textBox_I0->Name = L"textBox_I0";
 			this->textBox_I0->Size = System::Drawing::Size(48, 20);
 			this->textBox_I0->TabIndex = 4;
@@ -181,7 +187,7 @@ namespace Graph {
 			// 
 			// button2
 			// 
-			this->button2->Location = System::Drawing::Point(142, 506);
+			this->button2->Location = System::Drawing::Point(33, 538);
 			this->button2->Name = L"button2";
 			this->button2->Size = System::Drawing::Size(142, 29);
 			this->button2->TabIndex = 9;
@@ -191,7 +197,7 @@ namespace Graph {
 			// 
 			// textBox_L
 			// 
-			this->textBox_L->Location = System::Drawing::Point(67, 454);
+			this->textBox_L->Location = System::Drawing::Point(52, 415);
 			this->textBox_L->Name = L"textBox_L";
 			this->textBox_L->Size = System::Drawing::Size(48, 20);
 			this->textBox_L->TabIndex = 15;
@@ -202,7 +208,7 @@ namespace Graph {
 			this->label4->AutoSize = true;
 			this->label4->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label4->Location = System::Drawing::Point(45, 484);
+			this->label4->Location = System::Drawing::Point(30, 445);
 			this->label4->Name = L"label4";
 			this->label4->Size = System::Drawing::Size(17, 16);
 			this->label4->TabIndex = 14;
@@ -210,7 +216,7 @@ namespace Graph {
 			// 
 			// textBox_R
 			// 
-			this->textBox_R->Location = System::Drawing::Point(67, 480);
+			this->textBox_R->Location = System::Drawing::Point(52, 441);
 			this->textBox_R->Name = L"textBox_R";
 			this->textBox_R->Size = System::Drawing::Size(48, 20);
 			this->textBox_R->TabIndex = 17;
@@ -221,7 +227,7 @@ namespace Graph {
 			this->label5->AutoSize = true;
 			this->label5->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label5->Location = System::Drawing::Point(45, 507);
+			this->label5->Location = System::Drawing::Point(30, 468);
 			this->label5->Name = L"label5";
 			this->label5->Size = System::Drawing::Size(16, 16);
 			this->label5->TabIndex = 16;
@@ -229,7 +235,7 @@ namespace Graph {
 			// 
 			// textBox_V
 			// 
-			this->textBox_V->Location = System::Drawing::Point(67, 506);
+			this->textBox_V->Location = System::Drawing::Point(52, 467);
 			this->textBox_V->Name = L"textBox_V";
 			this->textBox_V->Size = System::Drawing::Size(48, 20);
 			this->textBox_V->TabIndex = 19;
@@ -240,7 +246,7 @@ namespace Graph {
 			this->label6->AutoSize = true;
 			this->label6->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label6->Location = System::Drawing::Point(47, 458);
+			this->label6->Location = System::Drawing::Point(32, 419);
 			this->label6->Name = L"label6";
 			this->label6->Size = System::Drawing::Size(14, 16);
 			this->label6->TabIndex = 18;
@@ -248,7 +254,7 @@ namespace Graph {
 			// 
 			// textBox_H
 			// 
-			this->textBox_H->Location = System::Drawing::Point(161, 400);
+			this->textBox_H->Location = System::Drawing::Point(252, 362);
 			this->textBox_H->Name = L"textBox_H";
 			this->textBox_H->Size = System::Drawing::Size(48, 20);
 			this->textBox_H->TabIndex = 21;
@@ -259,15 +265,15 @@ namespace Graph {
 			this->label7->AutoSize = true;
 			this->label7->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label7->Location = System::Drawing::Point(139, 401);
+			this->label7->Location = System::Drawing::Point(124, 363);
 			this->label7->Name = L"label7";
-			this->label7->Size = System::Drawing::Size(14, 16);
+			this->label7->Size = System::Drawing::Size(122, 16);
 			this->label7->TabIndex = 20;
-			this->label7->Text = L"h";
+			this->label7->Text = L"h - начальный шаг";
 			// 
 			// textBox_EPS
 			// 
-			this->textBox_EPS->Location = System::Drawing::Point(161, 423);
+			this->textBox_EPS->Location = System::Drawing::Point(323, 461);
 			this->textBox_EPS->Name = L"textBox_EPS";
 			this->textBox_EPS->Size = System::Drawing::Size(48, 20);
 			this->textBox_EPS->TabIndex = 23;
@@ -278,15 +284,15 @@ namespace Graph {
 			this->label8->AutoSize = true;
 			this->label8->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label8->Location = System::Drawing::Point(125, 423);
+			this->label8->Location = System::Drawing::Point(137, 461);
 			this->label8->Name = L"label8";
-			this->label8->Size = System::Drawing::Size(30, 16);
+			this->label8->Size = System::Drawing::Size(182, 16);
 			this->label8->TabIndex = 22;
-			this->label8->Text = L"eps";
+			this->label8->Text = L"Параметр для контроля лп";
 			// 
 			// textBox_tMax
 			// 
-			this->textBox_tMax->Location = System::Drawing::Point(67, 423);
+			this->textBox_tMax->Location = System::Drawing::Point(52, 384);
 			this->textBox_tMax->Name = L"textBox_tMax";
 			this->textBox_tMax->Size = System::Drawing::Size(48, 20);
 			this->textBox_tMax->TabIndex = 25;
@@ -297,7 +303,7 @@ namespace Graph {
 			this->label9->AutoSize = true;
 			this->label9->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label9->Location = System::Drawing::Point(19, 423);
+			this->label9->Location = System::Drawing::Point(4, 384);
 			this->label9->Name = L"label9";
 			this->label9->Size = System::Drawing::Size(42, 16);
 			this->label9->TabIndex = 24;
@@ -306,11 +312,13 @@ namespace Graph {
 			// checkBox_errorControl
 			// 
 			this->checkBox_errorControl->AutoSize = true;
-			this->checkBox_errorControl->Location = System::Drawing::Point(238, 402);
+			this->checkBox_errorControl->Checked = true;
+			this->checkBox_errorControl->CheckState = System::Windows::Forms::CheckState::Checked;
+			this->checkBox_errorControl->Location = System::Drawing::Point(199, 514);
 			this->checkBox_errorControl->Name = L"checkBox_errorControl";
-			this->checkBox_errorControl->Size = System::Drawing::Size(146, 17);
+			this->checkBox_errorControl->Size = System::Drawing::Size(93, 17);
 			this->checkBox_errorControl->TabIndex = 29;
-			this->checkBox_errorControl->Text = L"Параметр контроля ЛП";
+			this->checkBox_errorControl->Text = L"Контроль ЛП";
 			this->checkBox_errorControl->UseVisualStyleBackColor = true;
 			// 
 			// checkBox_boundary
@@ -318,7 +326,7 @@ namespace Graph {
 			this->checkBox_boundary->AutoSize = true;
 			this->checkBox_boundary->Checked = true;
 			this->checkBox_boundary->CheckState = System::Windows::Forms::CheckState::Checked;
-			this->checkBox_boundary->Location = System::Drawing::Point(238, 426);
+			this->checkBox_boundary->Location = System::Drawing::Point(199, 538);
 			this->checkBox_boundary->Name = L"checkBox_boundary";
 			this->checkBox_boundary->Size = System::Drawing::Size(172, 17);
 			this->checkBox_boundary->TabIndex = 31;
@@ -362,6 +370,8 @@ namespace Graph {
 			// 
 			// tabPage1
 			// 
+			this->tabPage1->Controls->Add(this->label10);
+			this->tabPage1->Controls->Add(this->textBox_epsilon_zp);
 			this->tabPage1->Controls->Add(this->textBox_max_h);
 			this->tabPage1->Controls->Add(this->label_max_h);
 			this->tabPage1->Controls->Add(this->zedGraphControl1);
@@ -393,9 +403,28 @@ namespace Graph {
 			this->tabPage1->UseVisualStyleBackColor = true;
 			this->tabPage1->Click += gcnew System::EventHandler(this, &MyForm::tabPage1_Click);
 			// 
+			// label10
+			// 
+			this->label10->AutoSize = true;
+			this->label10->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
+				static_cast<System::Byte>(204)));
+			this->label10->Location = System::Drawing::Point(143, 433);
+			this->label10->Name = L"label10";
+			this->label10->Size = System::Drawing::Size(174, 16);
+			this->label10->TabIndex = 36;
+			this->label10->Text = L"Точность выхода на гран.";
+			// 
+			// textBox_epsilon_zp
+			// 
+			this->textBox_epsilon_zp->Location = System::Drawing::Point(323, 432);
+			this->textBox_epsilon_zp->Name = L"textBox_epsilon_zp";
+			this->textBox_epsilon_zp->Size = System::Drawing::Size(48, 20);
+			this->textBox_epsilon_zp->TabIndex = 35;
+			this->textBox_epsilon_zp->Text = L"1e-8";
+			// 
 			// textBox_max_h
 			// 
-			this->textBox_max_h->Location = System::Drawing::Point(213, 369);
+			this->textBox_max_h->Location = System::Drawing::Point(323, 406);
 			this->textBox_max_h->Name = L"textBox_max_h";
 			this->textBox_max_h->Size = System::Drawing::Size(48, 20);
 			this->textBox_max_h->TabIndex = 34;
@@ -406,7 +435,7 @@ namespace Graph {
 			this->label_max_h->AutoSize = true;
 			this->label_max_h->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 9.75F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(204)));
-			this->label_max_h->Location = System::Drawing::Point(19, 369);
+			this->label_max_h->Location = System::Drawing::Point(129, 406);
 			this->label_max_h->Name = L"label_max_h";
 			this->label_max_h->Size = System::Drawing::Size(188, 16);
 			this->label_max_h->TabIndex = 33;
@@ -433,7 +462,7 @@ namespace Graph {
 				static_cast<System::Byte>(204)));
 			this->label3->Location = System::Drawing::Point(0, 369);
 			this->label3->Name = L"label3";
-			this->label3->Size = System::Drawing::Size(775, 198);
+			this->label3->Size = System::Drawing::Size(551, 180);
 			this->label3->TabIndex = 35;
 			this->label3->Text = resources->GetString(L"label3.Text");
 			// 
@@ -467,6 +496,140 @@ namespace Graph {
 
 		}
 #pragma endregion
+
+		private: double CalculateMaxGlobalErrorForFixedStep(double h, double L, double R,
+			double V, double I0, double t_end) {
+			double t = 0.0;
+			double I_num = I0;
+			double max_global_error = 0.0;
+
+			// Важно: используем ФИКСИРОВАННЫЙ шаг без адаптации!
+			while (t < t_end) {
+				// Чтобы точно попасть на t_end
+				double current_h = h;
+				if (t + h > t_end) {
+					current_h = t_end - t;
+				}
+
+				// Один шаг РК4
+				I_num = rungeKutta4(t, I_num, current_h, L, R, V);
+				t += current_h;
+
+				// Точное решение
+				double I_exact = exactSolutionRL(t, I0, L, R, V);
+				double error = Math::Abs(I_num - I_exact);
+
+				if (error > max_global_error) {
+					max_global_error = error;
+				}
+			}
+
+			return max_global_error;
+		}
+
+		private: System::Void button3_Click(System::Object^ sender, System::EventArgs^ e) {
+			try {
+				// Получаем параметры от пользователя
+				double L = Convert::ToDouble(textBox_L->Text);
+				double R = Convert::ToDouble(textBox_R->Text);
+				double V = Convert::ToDouble(textBox_V->Text);
+				double I0 = Convert::ToDouble(textBox_I0->Text);
+				double t_end = Convert::ToDouble(textBox_tMax->Text);
+
+				// Массив шагов для теста (каждый в 2 раза меньше)
+				array<double>^ h_values = { 0.1, 0.05, 0.025, 0.0125, 0.00625 };
+				array<double>^ max_errors = gcnew array<double>(h_values->Length);
+
+				richTextBox_info->Clear();
+				richTextBox_info->AppendText("=== ПРОВЕРКА ПОРЯДКА МЕТОДА РК4 ===\n");
+				richTextBox_info->AppendText("(по методичке стр. 22-23)\n\n");
+
+				// 1. Вычисляем погрешности для разных шагов
+				for (int i = 0; i < h_values->Length; i++) {
+					double h = h_values[i];
+					max_errors[i] = CalculateMaxGlobalErrorForFixedStep(h, L, R, V, I0, t_end);
+				}
+
+				// 2. Выводим таблицу результатов
+				richTextBox_info->AppendText("Таблица погрешностей:\n");
+				richTextBox_info->AppendText("h\t\tMax |E|\t\t\tE(h)/E(h/2)\t\tp (порядок)\n");
+				richTextBox_info->AppendText("------------------------------------------------------------------------\n");
+
+				for (int i = 0; i < h_values->Length; i++) {
+					String^ ratio_text = "—";
+					String^ order_text = "—";
+
+					if (i > 0) {
+						double ratio = max_errors[i - 1] / max_errors[i];
+						ratio_text = ratio.ToString("F2");
+
+						// Вычисляем экспериментальный порядок по формуле из методички
+						double p_exp = Math::Log(max_errors[i - 1] / max_errors[i]) /
+							Math::Log(h_values[i - 1] / h_values[i]);
+						order_text = p_exp.ToString("F2");
+					}
+
+					richTextBox_info->AppendText(
+						h_values[i].ToString("F5") + "\t" +
+						max_errors[i].ToString("E4") + "\t\t" +
+						ratio_text + "\t\t\t" +
+						order_text + "\n"
+					);
+				}
+
+				// 3. Вычисляем средний порядок
+				double sum_p = 0.0;
+				int count_p = 0;
+				for (int i = 1; i < h_values->Length; i++) {
+					double p_exp = Math::Log(max_errors[i - 1] / max_errors[i]) /
+						Math::Log(h_values[i - 1] / h_values[i]);
+					sum_p += p_exp;
+					count_p++;
+				}
+				double avg_p = sum_p / count_p;
+
+				richTextBox_info->AppendText("\n");
+				richTextBox_info->AppendText("Средний экспериментальный порядок: " + avg_p.ToString("F2") + "\n");
+				richTextBox_info->AppendText("Теоретический порядок РК4: 4.00\n");
+				richTextBox_info->AppendText("\n");
+
+				// 4. Оценка результата
+				String^ message = "";
+				if (avg_p > 3.8 && avg_p < 4.2) {
+					message = "✅ СХОДИМОСТЬ ЕСТЬ!\n\n" +
+						"Средний порядок: " + avg_p.ToString("F2") + " ≈ 4.00\n" +
+						"Метод РК4 работает корректно.\n" +
+						"При уменьшении шага в 2 раза погрешность уменьшается в ~16 раз.";
+
+					MessageBox::Show(message, "Проверка сходимости",
+						MessageBoxButtons::OK, MessageBoxIcon::Information);
+				}
+				else if (avg_p > 3.5 && avg_p < 4.5) {
+					message = "⚠️ СХОДИМОСТЬ ЕСТЬ, но с небольшими отклонениями\n\n" +
+						"Средний порядок: " + avg_p.ToString("F2") + " (ожидалось 4.00)\n" +
+						"Возможны небольшие погрешности вычислений.";
+
+					MessageBox::Show(message, "Проверка сходимости",
+						MessageBoxButtons::OK, MessageBoxIcon::Warning);
+				}
+				else {
+					message = "❌ ПРОБЛЕМЫ СО СХОДИМОСТЬЮ!\n\n" +
+						"Средний порядок: " + avg_p.ToString("F2") + " (ожидалось 4.00)\n" +
+						"Метод может работать некорректно.\n" +
+						"Проверьте реализацию метода РК4.";
+
+					MessageBox::Show(message, "Проверка сходимости",
+						MessageBoxButtons::OK, MessageBoxIcon::Error);
+				}
+
+				richTextBox_info->AppendText("\n" + message + "\n");
+
+			}
+			catch (Exception^ ex) {
+				MessageBox::Show("Ошибка проверки сходимости: " + ex->Message,
+					"Ошибка", MessageBoxButtons::OK, MessageBoxIcon::Error);
+			}
+		}
 
 	private: System::Void button1_Click(System::Object^ sender, System::EventArgs^ e) {
 		try {
@@ -528,6 +691,8 @@ namespace Graph {
 			dataGridView1->Columns->Add("global_error", "Глоб. погр");
 			dataGridView1->Columns->Add("local_error", "ОЛП");
 			dataGridView1->Columns->Add("step", "Шаг h");
+			dataGridView1->Columns->Add("inc_count", "Увел. шага *2");
+			dataGridView1->Columns->Add("dec_count", "Умен. шага /2");
 
 			// Численное решение методом Рунге-Кутта
 		// Численное решение
@@ -573,47 +738,119 @@ namespace Graph {
 			exact_solution_list->Add(t, I_exact_first);
 
 			// === ПАРАМЕТРЫ КРИТЕРИЕВ ОСТАНОВКИ ===
-			const double h_min = 1e-12;        // минимально допустимый шаг
+			const double h_min = 1e-15;        // минимально допустимый шаг
 			const double eps_steady = 1e-5;    // допуск для установившегося режима
 			int steady_reached = 0;       // флаг установившегося режима
 
 			int rowIdx0 = dataGridView1->Rows->Add();
 			dataGridView1->Rows[rowIdx0]->Cells[0]->Value = i.ToString();
-			dataGridView1->Rows[rowIdx0]->Cells[1]->Value = t.ToString("F4");
+			dataGridView1->Rows[rowIdx0]->Cells[1]->Value = t.ToString("F10");
 			dataGridView1->Rows[rowIdx0]->Cells[2]->Value = I_num;
 			dataGridView1->Rows[rowIdx0]->Cells[3]->Value = "0";
 			dataGridView1->Rows[rowIdx0]->Cells[4]->Value = I_exact_first;
 			dataGridView1->Rows[rowIdx0]->Cells[5]->Value = "0";
 			dataGridView1->Rows[rowIdx0]->Cells[6]->Value = "0";
-			dataGridView1->Rows[rowIdx0]->Cells[7]->Value = current_h.ToString("F6");
+			dataGridView1->Rows[rowIdx0]->Cells[7]->Value = "0";
+			dataGridView1->Rows[rowIdx0]->Cells[8]->Value = step_increased_count.ToString();
+			dataGridView1->Rows[rowIdx0]->Cells[9]->Value = step_decreased_count.ToString();
 
-			while (t < t_end && step_count < maxsteps) {
+
+			double epsilon_zp = Convert::ToDouble(textBox_epsilon_zp->Text);
+
+			while (t < t_end && step_count < maxsteps && !boundary_reached) {
 				double I_num_before = I_num;
 				double local_error_est = 0.0;
 				double v_half2 = 0.0;
+				double h_to_use = current_h;
+				int inc_count_snapshot = step_increased_count;
+				int dec_count_snapshot = step_decreased_count;
 
-				// КОНТРОЛЬ ГРАНИЦЫ
+				// НОВОЕ по методичке:
 				if (checkBoundary) {
-					current_h = adjustStepToBoundary(t, current_h, t_end);
-					if (current_h < 1e-12) { // слишком маленький шаг
-						boundary_reached = true;
-						t = t_end;
-						I_num = exactSolutionRL(t, I0, L, R, V);
+					// Проверяем условие выхода на границу
+					// t_next - время, которое мы собираемся достичь на ЭТОМ шаге
+					double t_next = t + current_h;
+
+					// Условие из методички: x_N ∈ [X - ε_zp, X]
+					// 1. Точка УЖЕ в допустимом интервале
+					if (t_next >= t_end - epsilon_zp && t_next <= t_end) {
+
+						// просто принимаем шаг
+						double t_old = t;
+						double I_old = I_num;
+
+						double I_h = rungeKutta4(t_old, I_old, current_h, L, R, V);
+
+						t = t_next;
+						I_num = I_h;
+						inc_count_snapshot = step_increased_count;
+						dec_count_snapshot = step_decreased_count;
+						double I_exact_new = exactSolutionRL(t, I0, L, R, V);
+						double global_error = I_exact_new - I_h;
+
+						// Обновляем максимум глобальной погрешности
+						if (global_error > max_global_error) {
+							max_global_error = global_error;
+							max_global_error_time = t;
+						}
+						if (global_error < min_global_error && global_error > 0) {
+							min_global_error = global_error;
+							min_global_error_time = t;
+						}
+
+						if (useErrorControl) {
+							// 2. Два полушага h/2 → ṽ_{n+1}
+							double half_h = current_h / 2.0;
+							double v_half1 = rungeKutta4(t_old, I_old, half_h, L, R, V);
+							v_half2 = rungeKutta4(t_old + half_h, v_half1, half_h, L, R, V);
+
+							// 3. Локальная погрешность
+							double S = (v_half2 - I_h) / two_p_minus_1;
+							local_error_est = Math::Abs(16.0 * S);
+
+							// Для статистики локальных погрешностей
+							if (local_error_est > max_local_error) {
+								max_local_error = local_error_est;
+								max_local_error_time = t;
+							}
+
+							if (local_error_est < min_local_error && local_error_est > 0.0) {
+								min_local_error = local_error_est;
+								min_local_error_time = t;
+							}
+						}
+
+
+
+						i++;
+						step_count++;
 						int rowIdx = dataGridView1->Rows->Add();
 						dataGridView1->Rows[rowIdx]->Cells[0]->Value = i.ToString();
-						dataGridView1->Rows[rowIdx]->Cells[1]->Value = t.ToString("F4");
-						dataGridView1->Rows[rowIdx]->Cells[2]->Value = I_num.ToString("F6");
-						dataGridView1->Rows[rowIdx0]->Cells[3]->Value = "0.0";
-						dataGridView1->Rows[rowIdx]->Cells[4]->Value = I_num.ToString("F6");
-						dataGridView1->Rows[rowIdx]->Cells[5]->Value = "0.0";
-						dataGridView1->Rows[rowIdx]->Cells[6]->Value = "0.0";
-						dataGridView1->Rows[rowIdx]->Cells[7]->Value = "0.0";
+						dataGridView1->Rows[rowIdx]->Cells[1]->Value = t.ToString("F10");
+						dataGridView1->Rows[rowIdx]->Cells[2]->Value = I_h;
+						if (useErrorControl) { dataGridView1->Rows[rowIdx]->Cells[3]->Value = v_half2; }
+						else { dataGridView1->Rows[rowIdx]->Cells[3]->Value = "0"; }
+						dataGridView1->Rows[rowIdx]->Cells[4]->Value = I_exact_new;
+						dataGridView1->Rows[rowIdx]->Cells[5]->Value = global_error.ToString("E3");
+						if (useErrorControl) { dataGridView1->Rows[rowIdx]->Cells[6]->Value = local_error_est.ToString("E3"); }
+						else { dataGridView1->Rows[rowIdx]->Cells[6]->Value = local_error_est.ToString("E3"); }
+
+						dataGridView1->Rows[rowIdx]->Cells[7]->Value = h_to_use.ToString("F10");
+
+						dataGridView1->Rows[rowIdx]->Cells[8]->Value = inc_count_snapshot.ToString();
+						dataGridView1->Rows[rowIdx]->Cells[9]->Value = dec_count_snapshot.ToString();
+
+						min_step = Math::Min(min_step, h_to_use);
+						max_step = Math::Max(max_step, h_to_use);
+
 						num_solution_list->Add(t, I_num);
-						exact_solution_list->Add(t, I_num);
+						exact_solution_list->Add(t, I_exact_new);
+
+						steady_reached = 0;
+						boundary_reached = true;
 						break;
 					}
 				}
-
 				if (useErrorControl) {
 					bool step_accepted = false;
 					while (!step_accepted) {
@@ -634,12 +871,12 @@ namespace Graph {
 						double eps_low = tolerance / two_p_plus_1;
 						double eps_high = tolerance;
 
-						if (local_error_est <= eps_high) {
+						if (Math::Abs(S) <= eps_high) {
 							// Шаг принят
 							I_num = I_num_before;
 							t += current_h;
 							step_accepted = true;
-							
+							h_to_use = current_h;
 							// Для статистики локальных погрешностей
 							if (local_error_est > max_local_error) {
 								max_local_error = local_error_est;
@@ -651,14 +888,16 @@ namespace Graph {
 								min_local_error_time = t;
 							}
 
+							inc_count_snapshot = step_increased_count;
+							dec_count_snapshot = step_decreased_count;
 
 							// Корректировка шага
-							if (local_error_est < eps_low) {
+							if (Math::Abs(S) < eps_low) {
 								current_h *= 2.0;
 								step_increased_count++;
 							}
 
-
+							
 							// иначе оставляем шаг h
 						}
 						else {
@@ -668,6 +907,7 @@ namespace Graph {
 						}
 					}
 				}
+				
 				else {
 					// Без контроля погрешности, но вычисляем локальную погрешность для анализа
 
@@ -676,26 +916,6 @@ namespace Graph {
 
 					// 1. Один шаг h
 					double v_full = rungeKutta4(t_start, I_num_start, current_h, L, R, V);
-
-					// 2. Два полушага h/2
-					double half_h = current_h / 2.0;
-					double v_half1 = rungeKutta4(t_start, I_num_start, half_h, L, R, V);
-					double v_half2 = rungeKutta4(t_start + half_h, v_half1, half_h, L, R, V);
-
-					// 3. Локальная погрешность (оценка главного члена)
-					double S = (v_half2 - v_full) / two_p_minus_1;  // two_p_minus_1 = 15
-					local_error_est = Math::Abs(16.0 * S);  // Главный член: 2^p * S = 16 * S
-
-					// Для статистики локальных погрешностей
-					if (local_error_est > max_local_error) {
-						max_local_error = local_error_est;
-						max_local_error_time = t;
-					}
-
-					if (local_error_est < min_local_error && local_error_est > 0.0) {
-						min_local_error = local_error_est;
-						min_local_error_time = t;
-					}
 
 					// 4. Используем численное решение
 					I_num = v_full;  // Используем грубое решение (как при отключенном контроле)
@@ -711,12 +931,6 @@ namespace Graph {
 					break;
 				}
 
-				if (Math::Abs(I_num - I_steady) < eps_steady &&
-					Math::Abs(I_num - I_num_before) < eps_steady) {
-					steady_reached = 3;
-					break;
-				}
-
 
 				if (current_h < min_step)
 					min_step = current_h;
@@ -728,7 +942,7 @@ namespace Graph {
 				double I_exact_new = exactSolutionRL(t, I0, L, R, V);
 
 				// Глобальная погрешность
-				double global_error = std::abs(I_num_before - I_exact_new);
+				double global_error = (I_exact_new - I_num_before);
 
 				// Обновляем максимум глобальной погрешности
 				if (global_error > max_global_error) {
@@ -740,21 +954,33 @@ namespace Graph {
 					min_global_error_time = t;
 				}
 
+				if (Math::Abs(I_num - I_steady) < eps_steady &&
+					Math::Abs(I_num - I_num_before) < eps_steady) {
+					steady_reached = 3;
+					break;
+				}
+
+
+
 				// Добавляем строку в таблицу
 				i++;
 				int rowIdx = dataGridView1->Rows->Add();
 				dataGridView1->Rows[rowIdx]->Cells[0]->Value = i.ToString();
-				dataGridView1->Rows[rowIdx]->Cells[1]->Value = t.ToString("F4");
+				dataGridView1->Rows[rowIdx]->Cells[1]->Value = t.ToString("F10");
 				dataGridView1->Rows[rowIdx]->Cells[2]->Value = I_num_before;
 				dataGridView1->Rows[rowIdx]->Cells[3]->Value = v_half2;
 				dataGridView1->Rows[rowIdx]->Cells[4]->Value = I_exact_new;
 				dataGridView1->Rows[rowIdx]->Cells[5]->Value = global_error.ToString("E3");
 				dataGridView1->Rows[rowIdx]->Cells[6]->Value = local_error_est.ToString("E3");
-				dataGridView1->Rows[rowIdx]->Cells[7]->Value = current_h.ToString("F6");
+				dataGridView1->Rows[rowIdx]->Cells[7]->Value = h_to_use.ToString("F10");
+				dataGridView1->Rows[rowIdx]->Cells[8]->Value = inc_count_snapshot.ToString();
+				dataGridView1->Rows[rowIdx]->Cells[9]->Value = dec_count_snapshot.ToString();
 
 				// Добавляем точки на графики
 				num_solution_list->Add(t, I_num);
 				exact_solution_list->Add(t, I_exact_new);
+
+
 
 				step_count++;
 
@@ -762,6 +988,7 @@ namespace Graph {
 					steady_reached = 1;
 					break;
 				}
+
 			}
 
 			// Настраиваем графики
@@ -794,18 +1021,16 @@ namespace Graph {
 				stopReason = "\nОстановка: шаг интегрирования стал слишком мал";
 			}
 			else if (steady_reached == 3) {
-				stopReason = "\nОстановка: достигнут установившийся режим";
+				stopReason = "\nОстановка: достигнут установившийся ток";
 			}
 			else if (steady_reached == 0) {
-				stopReason = "\nОстановка: достигнуто конечное время";
+				stopReason = "\nОстановка: достигнут лимит времени";
 			}
 
 			// Выводим информацию о параметрах
 			richTextBox_info->Text = String::Format(
 				"Параметры: L={0:F2} Гн, R={1:F1} Ом, \nV={2:F1} В, I0={3:F2} А",
 				L, R, V, I0) +
-				"\nметод: Рунге-Кутта 4ого порядка c контролем лп"
-
 				"\n\nПостоянная времени L/R = " + tau.ToString("F3") + " с" +
 				"\nУстановившийся ток V/R = " + I_steady.ToString("F3") + " А"
 				+ "\n\nАдаптация шага:"
@@ -813,8 +1038,8 @@ namespace Graph {
 				+ "\nУменьшение шага: " + step_decreased_count.ToString() + " раз"
 				+ "\n\nМаксимальное число шагов: " + maxsteps.ToString()
 				+ "\nФактически выполнено шагов: " + step_count.ToString()
-				+ "\nДо конечного времени осталось: " + (t_end - t).ToString("F4")
-				+ stopReason
+				+ "\nДо конечного времени осталось: " + (t_end - t).ToString("F4") + " c"
+				+ stopReason 
 				+ "\n\nОценка локальной погрешности:"
 				+ "\nМаксимальная = " + max_local_error.ToString("E3") +
 				" при t = " + max_local_error_time.ToString("F4")
@@ -830,8 +1055,8 @@ namespace Graph {
 				" при t = " + min_global_error_time.ToString("F4")
 
 				+ "\n\nШаг интегрирования:"
-				+ "\nМинимальный шаг h_min = " + min_step.ToString("F4")
-				+ "\nМаксимальный шаг h_max = " + max_step.ToString("F4")
+				+ "\nМинимальный шаг h_min = " + min_step.ToString("F10")
+				+ "\nМаксимальный шаг h_max = " + max_step.ToString("F10")
 				;
 
 		}
@@ -869,5 +1094,6 @@ private: System::Void tabPage1_Click(System::Object^ sender, System::EventArgs^ 
 }
 private: System::Void label2_Click(System::Object^ sender, System::EventArgs^ e) {
 }
+
 };
 }
